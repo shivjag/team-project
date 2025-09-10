@@ -1,0 +1,14 @@
+C:\Users\Revanth\Desktop\CSharp\Density\bin\Debug\net9.0\Density.exe
+C:\Users\Revanth\Desktop\CSharp\Density\bin\Debug\net9.0\Density.deps.json
+C:\Users\Revanth\Desktop\CSharp\Density\bin\Debug\net9.0\Density.runtimeconfig.json
+C:\Users\Revanth\Desktop\CSharp\Density\bin\Debug\net9.0\Density.dll
+C:\Users\Revanth\Desktop\CSharp\Density\bin\Debug\net9.0\Density.pdb
+C:\Users\Revanth\Desktop\CSharp\Density\obj\Debug\net9.0\Density.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Revanth\Desktop\CSharp\Density\obj\Debug\net9.0\Density.AssemblyInfoInputs.cache
+C:\Users\Revanth\Desktop\CSharp\Density\obj\Debug\net9.0\Density.AssemblyInfo.cs
+C:\Users\Revanth\Desktop\CSharp\Density\obj\Debug\net9.0\Density.csproj.CoreCompileInputs.cache
+C:\Users\Revanth\Desktop\CSharp\Density\obj\Debug\net9.0\Density.dll
+C:\Users\Revanth\Desktop\CSharp\Density\obj\Debug\net9.0\refint\Density.dll
+C:\Users\Revanth\Desktop\CSharp\Density\obj\Debug\net9.0\Density.pdb
+C:\Users\Revanth\Desktop\CSharp\Density\obj\Debug\net9.0\Density.genruntimeconfig.cache
+C:\Users\Revanth\Desktop\CSharp\Density\obj\Debug\net9.0\ref\Density.dll
