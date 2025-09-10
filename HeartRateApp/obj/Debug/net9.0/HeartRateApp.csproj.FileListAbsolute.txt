@@ -1,0 +1,14 @@
+C:\Users\Rishika\source\repos\team-project\HeartRateApp\bin\Debug\net9.0\HeartRateApp.exe
+C:\Users\Rishika\source\repos\team-project\HeartRateApp\bin\Debug\net9.0\HeartRateApp.deps.json
+C:\Users\Rishika\source\repos\team-project\HeartRateApp\bin\Debug\net9.0\HeartRateApp.runtimeconfig.json
+C:\Users\Rishika\source\repos\team-project\HeartRateApp\bin\Debug\net9.0\HeartRateApp.dll
+C:\Users\Rishika\source\repos\team-project\HeartRateApp\bin\Debug\net9.0\HeartRateApp.pdb
+C:\Users\Rishika\source\repos\team-project\HeartRateApp\obj\Debug\net9.0\HeartRateApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rishika\source\repos\team-project\HeartRateApp\obj\Debug\net9.0\HeartRateApp.AssemblyInfoInputs.cache
+C:\Users\Rishika\source\repos\team-project\HeartRateApp\obj\Debug\net9.0\HeartRateApp.AssemblyInfo.cs
+C:\Users\Rishika\source\repos\team-project\HeartRateApp\obj\Debug\net9.0\HeartRateApp.csproj.CoreCompileInputs.cache
+C:\Users\Rishika\source\repos\team-project\HeartRateApp\obj\Debug\net9.0\HeartRateApp.dll
+C:\Users\Rishika\source\repos\team-project\HeartRateApp\obj\Debug\net9.0\refint\HeartRateApp.dll
+C:\Users\Rishika\source\repos\team-project\HeartRateApp\obj\Debug\net9.0\HeartRateApp.pdb
+C:\Users\Rishika\source\repos\team-project\HeartRateApp\obj\Debug\net9.0\HeartRateApp.genruntimeconfig.cache
+C:\Users\Rishika\source\repos\team-project\HeartRateApp\obj\Debug\net9.0\ref\HeartRateApp.dll
