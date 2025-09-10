@@ -1,0 +1,14 @@
+/Users/shashankjagannatham/team-project/bin/Debug/net8.0/team-project
+/Users/shashankjagannatham/team-project/bin/Debug/net8.0/team-project.deps.json
+/Users/shashankjagannatham/team-project/bin/Debug/net8.0/team-project.runtimeconfig.json
+/Users/shashankjagannatham/team-project/bin/Debug/net8.0/team-project.dll
+/Users/shashankjagannatham/team-project/bin/Debug/net8.0/team-project.pdb
+/Users/shashankjagannatham/team-project/obj/Debug/net8.0/team-project.GeneratedMSBuildEditorConfig.editorconfig
+/Users/shashankjagannatham/team-project/obj/Debug/net8.0/team-project.AssemblyInfoInputs.cache
+/Users/shashankjagannatham/team-project/obj/Debug/net8.0/team-project.AssemblyInfo.cs
+/Users/shashankjagannatham/team-project/obj/Debug/net8.0/team-project.csproj.CoreCompileInputs.cache
+/Users/shashankjagannatham/team-project/obj/Debug/net8.0/team-project.dll
+/Users/shashankjagannatham/team-project/obj/Debug/net8.0/refint/team-project.dll
+/Users/shashankjagannatham/team-project/obj/Debug/net8.0/team-project.pdb
+/Users/shashankjagannatham/team-project/obj/Debug/net8.0/team-project.genruntimeconfig.cache
+/Users/shashankjagannatham/team-project/obj/Debug/net8.0/ref/team-project.dll
